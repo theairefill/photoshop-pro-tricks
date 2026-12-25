@@ -7,6 +7,10 @@
     "name": "The AI Refill",
     "url": "https://www.youtube.com/@theairefill"
   },
+  "homepage": "https://www.youtube.com/@theairefill",
+  "documentationUrl": "https://github.com/theairefill/photoshop-pro-tricks#readme",
+  "supportUrl": "https://github.com/theairefill/photoshop-pro-tricks/issues",
+  "privacyPolicyUrl": "https://github.com/theairefill/photoshop-pro-tricks#privacy",
   "repository": "https://github.com/theairefill/photoshop-pro-tricks",
   "license": "MIT",
   "keywords": [
