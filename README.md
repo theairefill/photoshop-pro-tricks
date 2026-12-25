@@ -51,6 +51,11 @@ Read [`SKILL.md`](skills/photoshop-pro-tricks/SKILL.md) before you install it. T
 
 This skill contains no API keys, tokens, account names or personal paths, and it tells Claude never to write any into files or metadata.
 
+- **Files:** Claude works only in the folders you approve and saves new versions on your own computer. The skill has no server, collects nothing and sends nothing to its author.
+- **Adobe:** when you use a cloud AI feature such as Generative Fill or Firefly, Photoshop or the Adobe connector sends that image or selection to Adobe, under your own Adobe account and Adobe's terms.
+- **YouTube and web search:** the optional research step sends only the technique being looked up.
+- **Claude:** screenshots and files Claude looks at are handled like the rest of your conversation.
+
 ## Credits
 
 The techniques were learned from public Photoshop tutorials. Thanks to everyone who teaches Photoshop for free. This project is not affiliated with or endorsed by Adobe or Anthropic. Photoshop, Firefly and Adobe are trademarks of Adobe.
