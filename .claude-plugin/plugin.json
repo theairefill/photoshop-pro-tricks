@@ -1,0 +1,19 @@
+{
+  "name": "photoshop-pro-tricks",
+  "displayName": "Photoshop Pro Tricks",
+  "version": "1.0.0",
+  "description": "Run real Photoshop jobs on your own computer with pro tricks, non-destructive steps and honest AI-feature verdicts.",
+  "author": {
+    "name": "The AI Refill",
+    "url": "https://www.youtube.com/@theairefill"
+  },
+  "repository": "https://github.com/theairefill/photoshop-pro-tricks",
+  "license": "MIT",
+  "keywords": [
+    "photoshop",
+    "design",
+    "retouching",
+    "firefly",
+    "claude-skill"
+  ]
+}
