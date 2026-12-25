@@ -10,7 +10,7 @@ A free Claude skill by **The AI Refill** that runs real Photoshop jobs on your o
 - Can look up 2–5 YouTube tutorials on the topic before starting.
 - Uses Photoshop's built-in AI and Adobe Firefly tools where they help, and warns about credit costs.
 - Matches the *look* of a reference image (palette, contrast, grain, light). It never copies someone's artwork.
-- Pro tricks and honest AI-feature verdicts, summarised in our own words from PiXimperfect's public Photoshop videos (June to December 2026).
+- Pro tricks and honest AI-feature verdicts, learned from public Photoshop tutorials and written in our own words.
 
 ## Install
 
@@ -53,7 +53,7 @@ This skill contains no API keys, tokens, account names or personal paths, and it
 
 ## Credits
 
-The techniques come from [PiXimperfect](https://www.youtube.com/@PiXimperfect)'s public videos. Go and watch them. This project is not affiliated with or endorsed by PiXimperfect, Adobe or Anthropic. Photoshop, Firefly and Adobe are trademarks of Adobe.
+The techniques were learned from public Photoshop tutorials. Thanks to everyone who teaches Photoshop for free. This project is not affiliated with or endorsed by Adobe or Anthropic. Photoshop, Firefly and Adobe are trademarks of Adobe.
 
 ## License
 

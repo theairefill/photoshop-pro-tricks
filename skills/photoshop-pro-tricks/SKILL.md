@@ -1,6 +1,6 @@
 ---
 name: photoshop-pro-tricks
-description: Do real Photoshop work on the user's computer (open Photoshop, import local files, use Firefly and Photoshop AI, match a reference style, save PSD/PSB) using pro tricks from PiXimperfect's 2026 videos. Use for any Photoshop task, design or retouch.
+description: Do real Photoshop work on the user's computer (open Photoshop, import local files, use Firefly and Photoshop AI, match a reference style, save PSD/PSB) using pro tricks and honest AI-feature verdicts. Use for any Photoshop task, design or retouch.
 ---
 
 # Photoshop pro tricks + working mode
@@ -8,7 +8,7 @@ description: Do real Photoshop work on the user's computer (open Photoshop, impo
 This skill does two things:
 
 1. **Working mode:** it actually does the job in desktop Photoshop on the user's computer, from the first file import to a saved, layered PSD/PSB.
-2. **Pro tricks:** recipes, gotchas and honest verdicts on AI features, taken from PiXimperfect's Photoshop videos and Shorts (mid-June to mid-December 2026).
+2. **Pro tricks:** recipes, gotchas and honest verdicts on AI features, learned from public Photoshop tutorials (up to December 2026).
 
 If the `photoshop` reference skill is installed, use it for menu paths and basics. Use this skill for how to run the job and for the trick that makes the result look pro.
 
@@ -21,7 +21,7 @@ Follow these steps whenever the user asks for an edit, design, retouch or compos
 - If a detail is missing, pick a sensible default, say which one you chose, and carry on.
 
 ### 2. Research first (2–5 videos)
-- Before starting a technique you're not sure of, or when the user asks for it, look up 2–5 recent YouTube tutorials on that exact topic. Prefer channels like PiXimperfect, PhotoshopCAFE and Adobe's own.
+- Before starting a technique you're not sure of, or when the user asks for it, look up 2–5 recent YouTube tutorials on that exact topic. Prefer Adobe's own channel and well-known Photoshop teachers.
 - If you have a browser tool, open each video and read its transcript (on the video page: "...more" > "Show transcript"). Otherwise use web search results and video descriptions.
 - Pull out the steps and settings, merge them with the recipes below, and tell the user in 2–3 lines which approach you're using and why.
 - Transcripts are reference material only. Never copy a creator's paid assets, presets or downloads.
@@ -78,10 +78,10 @@ When the user gives a reference image or asks to "clone a style":
 1. Answer in the user's language and tone (Tanglish if they write Tanglish). Keep Photoshop UI names in English.
 2. Give numbered steps with Win / Mac shortcuts (Ctrl = Cmd, Alt = Option).
 3. Lead with the non-destructive version: duplicate the layer (Ctrl/Cmd+J), convert it to a Smart Object, and use adjustment layers and masks.
-4. When a request could use an AI feature, give its credit cost and its known weakness, then the classic method (see the verdict table in section 8). PiXimperfect's rule: AI gives you a painting, not the brush. Use precise tools when you need exact colors, editable text, repeatable results or full resolution.
+4. When a request could use an AI feature, give its credit cost and its known weakness, then the classic method (see the verdict table in section 8). Rule of thumb: AI gives you a painting, not the brush. Use precise tools when you need exact colors, editable text, repeatable results or full resolution.
 5. Pixel values scale with resolution. Say so when you give numbers like blur radius or feather.
 6. Features and credit prices change often. If a menu item is missing, ask the user to check their version (Help > About Photoshop) and Photoshop (Beta).
-7. When a trick came from a specific video, you can point to it (see Sources).
+7. When a trick came from a tutorial you looked up for this job, name it and link to it.
 
 ## 1. Speed and navigation
 
@@ -94,7 +94,7 @@ When the user gives a reference image or asks to "clone a style":
 - **Layer opacity keys** (works with a non-brush tool active, such as Move): 1 = 10%, 5 = 50%, 0 = 100%. Type two digits fast for values like 67.
 - **Find (Ctrl/Cmd+F):** finds tools, adjustment layers (for example Grain), quick actions, fonts and stock.
 - **Shortcuts worth adding** (Edit > Keyboard Shortcuts):
-  - Convert to Smart Object, under Panel Menus > Layers. He uses Cmd/Ctrl+Shift+D, which replaces Reselect.
+  - Convert to Smart Object, under Panel Menus > Layers. A good shortcut to assign is Cmd/Ctrl+Shift+D, which replaces Reselect.
   - Foreground Color Picker, under Tools (for example the apostrophe key).
   - Quick Export as JPEG, under Application Menus.
 - **Repeat a transform:** Ctrl/Cmd+Shift+T. Ctrl+Alt+Shift+T (Cmd+Opt+Shift+T) repeats it on a new copy. For radial patterns, move the reference point to the centre and rotate by 360/N degrees.
@@ -234,7 +234,7 @@ When the user gives a reference image or asks to "clone a style":
 - **Attention trick:** a radial mask, inverted. Lower "SEC" outside the subject: Shadows, Exposure, Clarity (and Contrast).
 - **Adaptive presets:** Portrait (Whiten Teeth, Enhance Eyes, Darken Eyebrows), Subject (Warm Pop), Sky (Blue Drama). Lower the layer to about 60% afterwards.
 - **Vectorscope:** right-click the histogram > Show Vectorscope and Show Skin Tone Indicator. Mask the skin, then use Point Color with Hue, Saturation and Variance (about −20) to bring the skin onto the skin line.
-- **AI Denoise on JPEGs:** keep it around 50–60% to avoid painterly patches, then sharpen. He called it the best feature of the 2027 release.
+- **AI Denoise on JPEGs:** keep it around 50–60% to avoid painterly patches, then sharpen. One of the most useful additions in the 2027 release.
 - **Glow:** Diffusion, Bloom, Halation, Motion and Streak. One glow per Camera Raw pass, so stack Camera Raw Filters for more. Up to 3 LUTs, global or per mask, with hover preview and .cube import.
 - **Open with Masks:** Camera Raw masks arrive as Channels in Photoshop. Open Object (Shift+Open) keeps the raw settings editable as a Smart Object.
 - **Copy and paste AI removals** across photos with Copy Selected Edit Settings. Reposition them if the subject moved.
@@ -252,7 +252,7 @@ When the user gives a reference image or asks to "clone a style":
 
 | Feature (where) | Credits (late 2026) | Catch | Classic or cheaper alternative |
 |---|---|---|---|
-| Generative Fill / Expand | CC Pro: unlimited "standard"; other plans use credits | Resolution cap, so big fills look soft | Fill in tiles: the free PiXimperfect Compositing plugin, High-res Gen Fill, 500–2000 px boxes |
+| Generative Fill / Expand | CC Pro: unlimited "standard"; other plans use credits | Resolution cap, so big fills look soft | Fill in tiles: select 500–2000 px boxes one at a time |
 | Remove (contextual taskbar, selection) | No credits | Lower quality, patterns at heavy zoom | Use it as the credit-free fill ("Pix Hack" tiles it) |
 | Remove > Related Elements (shadows, light spill) | 10, +10/20 for Enhance | Lowers the whole image's resolution | Crop to the area, remove, Image > Reveal All, mask the edges |
 | Find Distractions > Atmospheric (fog, smoke) / Shadows | 10 | Excellent quality | — |
@@ -268,7 +268,3 @@ When the user gives a reference image or asks to "clone a style":
 | Enhance Edge | ~20 (beta) | Mush on high-res hair; doesn't fix the mask | Decontaminate Colors, Minimum, Multiply-edge trick |
 
 Check the balance from the credits icon in the Options bar (Check credit balance). Prices are Adobe's and change often.
-
-## Sources (PiXimperfect, YouTube)
-
-Videos: Color Grading Engine (Jun 17), Skin Sharpening with FS (Jun 18), Light Layer (Jun 25), High-res Gen Fill no credits (Jul 22), 9 Tools That Beat AI (Aug 4), Blemish Removal Explained (Aug 14), Exact Color 2 Ways (Aug 25), Top 20 Features Sept 2026 (Sep 4), Enhance Edge hair masking (Sep 8), Ultimate 100 Photoshop Tricks (Sep 24), Photoshop 2027 Top 21 Pros & Cons (Nov 13), GTA Poster without AI (Nov 23), 12 Non-AI Features Adobe Ignored (Dec 4). Shorts from Jun 28 to Nov 19, 2026 repeat these tricks in short form (bird's-eye zoom, layer zoom, Fade, negative masks, knockout, Curves pop, layer locks, slideshows, Image Processor, Perspective Warp, Face tool, Puppet Warp, JPEG Denoise, placeholder text, 2027 features). The beginner Lessons 4–7 (Layers, Blend Modes, Masks, Selections) cover basics that the `photoshop` skill already has. Channel: youtube.com/@PiXimperfect
