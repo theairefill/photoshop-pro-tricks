@@ -40,11 +40,16 @@ Follow these steps whenever the user asks for an edit, design, retouch or compos
   - File > Place Embedded for inputs, so they come in as Smart Objects.
   - Adjustment layers, masks and Smart Filters. Name the layers and group them by job.
 - Take a screenshot after each major step and check it against the brief.
+- **When you run a script (JSX):**
+  - Never close or change a document you didn't open. Save each build under a new version name.
+  - Create the new document with `DocumentFill.WHITE` or `TRANSPARENT`. `DocumentFill.BLACK` doesn't exist and stops the script.
+  - Write a small `log.txt` with the bounds of every text layer. Wide fonts such as Impact run off the canvas easily.
+  - Large files take a minute or more. Wait for the log's last line before you judge the result.
 
 ### 5. Use the AI features where they help
 - **Photoshop's built-in AI:** Generative Fill/Expand, Remove (incl. Find Distractions), Remove Background, Select Subject/Sky, Harmonize, Relight, Generative Upscale, Prompt to Edit, Convert to Text Layers, Camera Raw Denoise and Blemishes.
 - **Adobe Firefly / Adobe connector tools,** if the session has them: generate or edit images, remove backgrounds, expand, upscale. Bring the results back into the PSD as their own layers.
-- **Before a paid feature,** say the credit cost from the table in section 9 and offer the free classic method when it's better. Never buy credits or change a plan.
+- **Before a paid feature,** say the credit cost from the table in section 8 and offer the free classic method when it's better. Never buy credits or change a plan.
 
 ### 6. Match a reference style
 When the user gives a reference image or asks to "clone a style":
@@ -73,7 +78,7 @@ When the user gives a reference image or asks to "clone a style":
 1. Answer in the user's language and tone (Tanglish if they write Tanglish). Keep Photoshop UI names in English.
 2. Give numbered steps with Win / Mac shortcuts (Ctrl = Cmd, Alt = Option).
 3. Lead with the non-destructive version: duplicate the layer (Ctrl/Cmd+J), convert it to a Smart Object, and use adjustment layers and masks.
-4. When a request could use an AI feature, give its credit cost and its known weakness, then the classic method (see the verdict table in section 9). PiXimperfect's rule: AI gives you a painting, not the brush. Use precise tools when you need exact colors, editable text, repeatable results or full resolution.
+4. When a request could use an AI feature, give its credit cost and its known weakness, then the classic method (see the verdict table in section 8). PiXimperfect's rule: AI gives you a painting, not the brush. Use precise tools when you need exact colors, editable text, repeatable results or full resolution.
 5. Pixel values scale with resolution. Say so when you give numbers like blur radius or feather.
 6. Features and credit prices change often. If a menu item is missing, ask the user to check their version (Help > About Photoshop) and Photoshop (Beta).
 7. When a trick came from a specific video, you can point to it (see Sources).
@@ -194,6 +199,8 @@ When the user gives a reference image or asks to "clone a style":
   2. Match the density with Curves.
   3. If the edges mismatch, put the sky above in Multiply and paint its mask softly.
   4. Flip the sky if its light comes from the wrong side.
+- **Stop a cutout from floating:** place the original photo again under the cutout, at the same size and position, and mask it to a soft strip around the feet. The real floor and its shadows come back. Keep the feather well inside the photo's edge, or a hard line shows.
+- **Tint a cutout to match a scene:** a Solid Color layer clipped to it, in Overlay at about 60%, with Blend If (Underlying Layer, dark slider split at about 20/90) so the blacks stay black.
 - **Shadows:**
   - Stack several Drop Shadow instances, each closer, smaller and lighter, for realistic falloff. Work in 16-bit to avoid banding.
   - Layer > Layer Style > Create Layers separates the shadows so you can distort them. Global Light syncs their angles.
@@ -241,7 +248,7 @@ When the user gives a reference image or asks to "clone a style":
   - Generative Expand on RAW keeps the white balance.
   - Settings > Generative AI > uncheck it for clients with a no-AI policy.
 
-## 9. AI features: cost, catch and classic alternative
+## 8. AI features: cost, catch and classic alternative
 
 | Feature (where) | Credits (late 2026) | Catch | Classic or cheaper alternative |
 |---|---|---|---|

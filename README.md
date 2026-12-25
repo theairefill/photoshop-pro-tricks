@@ -2,6 +2,10 @@
 
 A free Claude skill by **The AI Refill** that runs real Photoshop jobs on your own computer and brings pro techniques to them.
 
+![Before: two separate robot images. After: one finished thumbnail made in Photoshop](docs/before-after.jpg)
+
+*A real job done with this skill: two AI-generated images became one YouTube thumbnail. Select Subject cutout, masks, colour layers and live text, all still editable in the PSD. No generative credits used in Photoshop.*
+
 - Opens desktop Photoshop, imports your local files, works non-destructively, and saves a layered PSD/PSB plus exports.
 - Can look up 2–5 YouTube tutorials on the topic before starting.
 - Uses Photoshop's built-in AI and Adobe Firefly tools where they help, and warns about credit costs.
