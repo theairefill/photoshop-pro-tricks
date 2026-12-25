@@ -41,11 +41,25 @@ Read [`SKILL.md`](skills/photoshop-pro-tricks/SKILL.md) before you install it. T
 
 > Open the photo in my Downloads folder, remove the people in the background, and save a layered PSD.
 
+> Make a 1280×720 YouTube thumbnail from these two images, with big editable text, and save the PSD and a JPG.
+
+> Match the colours of this photo to my reference image, using adjustment layers only.
+
+> Which is better for cutting out curly hair, Select Subject or Enhance Edge, and what does each one cost?
+
 ## Requirements
 
 - Adobe Photoshop (desktop) with your own Adobe account. Generative features use your own Firefly credits.
 - To let Claude drive Photoshop: computer use, or a shell with Photoshop scripting. Without either, Claude can still guide you step by step.
 - Optional: a browser tool, for reading tutorial transcripts.
+
+## What it runs
+
+The plugin is one instruction file, `SKILL.md`. It ships no programs, hooks, servers or scripts. To do a job, Claude uses the computer tools you have already given it: either clicks in Photoshop, or a short Photoshop script (JSX) that it writes for that job, explains first, and runs inside Photoshop. The skill never asks for passwords and never buys credits.
+
+## Help
+
+Something not working? [Open an issue](https://github.com/theairefill/photoshop-pro-tricks/issues) with your Photoshop version and what you asked for. Use the same page to report a security problem.
 
 ## Privacy
 
